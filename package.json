@@ -1,0 +1,35 @@
+{
+    "author": "Comet Designs",
+    "dependencies": {},
+    "keywords": [],
+    "name": "calendar-redux",
+    "pebble": {
+        "displayName": "Color Calendar Redux",
+        "enableMultiJS": true,
+        "messageKeys": [],
+        "projectType": "native",
+        "resources": {
+            "media": [
+                {
+                    "file": "images/menu_icon.png",
+                    "menuIcon": true,
+                    "name": "menu_icon",
+                    "targetPlatforms": null,
+                    "type": "bitmap"
+                }
+            ]
+        },
+        "sdkVersion": "3",
+        "targetPlatforms": [
+            "basalt",
+            "chalk",
+            "emery",
+            "gabbro"
+        ],
+        "uuid": "4c6e6f93-b7d2-4861-87e1-4e7b21fa0706",
+        "watchapp": {
+            "watchface": false
+        }
+    },
+    "version": "2.1.0"
+}
